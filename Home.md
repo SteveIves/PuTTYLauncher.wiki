@@ -16,7 +16,7 @@ If you find PuTTYLauncher useful and would like it to start automatically each t
 
 PuTTYLauncher presents a system tray icon with entries for each of your connection profiles. This means that connecting to, and for SSH sessions also loggin in to each of your your remote systems is potentially just two clicks away. If you would like PuTTYLauncher to start minimized in the system tray, check the "Start in system tray" box.
 
-# Connection Profiles
+# Connection Profile Properties
 
 ### Profile name
 
@@ -25,6 +25,14 @@ PuTTYLauncher presents a system tray icon with entries for each of your connecti
 ### Username
 
 ### Password
+
+# Connection Profiles
+
+### Creating a Connection Profile
+
+### Editing a Connection Profile
+
+### Deleting a Connection Profile
 
 # Saved Settings
 
